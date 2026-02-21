@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ThucTap\\Microsoft Visual Studio\\source\\QuanLyCongViec\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F9C82E8C-F792-4FF8-9FA4-FF7C889AA5C4}|QuanLyCongViec.Application\\QuanLyCongViec.Application.csproj|d:\\thuctap\\microsoft visual studio\\source\\quanlycongviec\\quanlycongviec.application\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9C82E8C-F792-4FF8-9FA4-FF7C889AA5C4}|QuanLyCongViec.Application\\QuanLyCongViec.Application.csproj|solutionrelative:quanlycongviec.application\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F670AE9-FE46-4A1A-99C2-66C5B463BEB5}|QuanLyCongViec.API\\QuanLyCongViec.API.csproj|d:\\thuctap\\microsoft visual studio\\source\\quanlycongviec\\quanlycongviec.api\\controllers\\notificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F670AE9-FE46-4A1A-99C2-66C5B463BEB5}|QuanLyCongViec.API\\QuanLyCongViec.API.csproj|solutionrelative:quanlycongviec.api\\controllers\\notificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\ThucTap\\Microsoft Visual Studio\\source\\QuanLyCongViec\\QuanLyCongViec.Infrastructure\\Migrations\\20260207163943_AddNotificationTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QuanLyCongViec.Infrastructure\\Migrations\\20260207163943_AddNotificationTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5BD7444-0EA2-4125-A456-3461AA71AC6F}|QuanLyCongViec.Infrastructure\\QuanLyCongViec.Infrastructure.csproj|d:\\thuctap\\microsoft visual studio\\source\\quanlycongviec\\quanlycongviec.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5BD7444-0EA2-4125-A456-3461AA71AC6F}|QuanLyCongViec.Infrastructure\\QuanLyCongViec.Infrastructure.csproj|solutionrelative:quanlycongviec.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C295AD62-6C4F-4CC1-894D-FCFE32F3EBDC}|QuanLyCongViec.Domain\\QuanLyCongViec.Domain.csproj|d:\\thuctap\\microsoft visual studio\\source\\quanlycongviec\\quanlycongviec.domain\\entities\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C295AD62-6C4F-4CC1-894D-FCFE32F3EBDC}|QuanLyCongViec.Domain\\QuanLyCongViec.Domain.csproj|solutionrelative:quanlycongviec.domain\\entities\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F670AE9-FE46-4A1A-99C2-66C5B463BEB5}|QuanLyCongViec.API\\QuanLyCongViec.API.csproj|d:\\thuctap\\microsoft visual studio\\source\\quanlycongviec\\quanlycongviec.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F670AE9-FE46-4A1A-99C2-66C5B463BEB5}|QuanLyCongViec.API\\QuanLyCongViec.API.csproj|solutionrelative:quanlycongviec.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9C82E8C-F792-4FF8-9FA4-FF7C889AA5C4}|QuanLyCongViec.Application\\QuanLyCongViec.Application.csproj|d:\\thuctap\\microsoft visual studio\\source\\quanlycongviec\\quanlycongviec.application\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9C82E8C-F792-4FF8-9FA4-FF7C889AA5C4}|QuanLyCongViec.Application\\QuanLyCongViec.Application.csproj|solutionrelative:quanlycongviec.application\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9C82E8C-F792-4FF8-9FA4-FF7C889AA5C4}|QuanLyCongViec.Application\\QuanLyCongViec.Application.csproj|d:\\thuctap\\microsoft visual studio\\source\\quanlycongviec\\quanlycongviec.application\\interfaces\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9C82E8C-F792-4FF8-9FA4-FF7C889AA5C4}|QuanLyCongViec.Application\\QuanLyCongViec.Application.csproj|solutionrelative:quanlycongviec.application\\interfaces\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5BD7444-0EA2-4125-A456-3461AA71AC6F}|QuanLyCongViec.Infrastructure\\QuanLyCongViec.Infrastructure.csproj|d:\\thuctap\\microsoft visual studio\\source\\quanlycongviec\\quanlycongviec.infrastructure\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5BD7444-0EA2-4125-A456-3461AA71AC6F}|QuanLyCongViec.Infrastructure\\QuanLyCongViec.Infrastructure.csproj|solutionrelative:quanlycongviec.infrastructure\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NotificationsController.cs",
+              "DocumentMoniker": "D:\\ThucTap\\Microsoft Visual Studio\\source\\QuanLyCongViec\\QuanLyCongViec.API\\Controllers\\NotificationsController.cs",
+              "RelativeDocumentMoniker": "QuanLyCongViec.API\\Controllers\\NotificationsController.cs",
+              "ToolTip": "D:\\ThucTap\\Microsoft Visual Studio\\source\\QuanLyCongViec\\QuanLyCongViec.API\\Controllers\\NotificationsController.cs",
+              "RelativeToolTip": "QuanLyCongViec.API\\Controllers\\NotificationsController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T16:42:46.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TaskService.cs",
+              "DocumentMoniker": "D:\\ThucTap\\Microsoft Visual Studio\\source\\QuanLyCongViec\\QuanLyCongViec.Application\\Services\\TaskService.cs",
+              "RelativeDocumentMoniker": "QuanLyCongViec.Application\\Services\\TaskService.cs",
+              "ToolTip": "D:\\ThucTap\\Microsoft Visual Studio\\source\\QuanLyCongViec\\QuanLyCongViec.Application\\Services\\TaskService.cs",
+              "RelativeToolTip": "QuanLyCongViec.Application\\Services\\TaskService.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAArwJkAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T16:40:00.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20260207163943_AddNotificationTable.cs",
+              "DocumentMoniker": "D:\\ThucTap\\Microsoft Visual Studio\\source\\QuanLyCongViec\\QuanLyCongViec.Infrastructure\\Migrations\\20260207163943_AddNotificationTable.cs",
+              "RelativeDocumentMoniker": "QuanLyCongViec.Infrastructure\\Migrations\\20260207163943_AddNotificationTable.cs",
+              "ToolTip": "D:\\ThucTap\\Microsoft Visual Studio\\source\\QuanLyCongViec\\QuanLyCongViec.Infrastructure\\Migrations\\20260207163943_AddNotificationTable.cs",
+              "RelativeToolTip": "QuanLyCongViec.Infrastructure\\Migrations\\20260207163943_AddNotificationTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T16:39:43.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\ThucTap\\Microsoft Visual Studio\\source\\QuanLyCongViec\\QuanLyCongViec.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "QuanLyCongViec.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "D:\\ThucTap\\Microsoft Visual Studio\\source\\QuanLyCongViec\\QuanLyCongViec.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "QuanLyCongViec.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwBoAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T16:37:57.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "D:\\ThucTap\\Microsoft Visual Studio\\source\\QuanLyCongViec\\QuanLyCongViec.Domain\\Entities\\Notification.cs",
+              "RelativeDocumentMoniker": "QuanLyCongViec.Domain\\Entities\\Notification.cs",
+              "ToolTip": "D:\\ThucTap\\Microsoft Visual Studio\\source\\QuanLyCongViec\\QuanLyCongViec.Domain\\Entities\\Notification.cs",
+              "RelativeToolTip": "QuanLyCongViec.Domain\\Entities\\Notification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T16:37:33.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "D:\\ThucTap\\Microsoft Visual Studio\\source\\QuanLyCongViec\\QuanLyCongViec.API\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "QuanLyCongViec.API\\Controllers\\TasksController.cs",
+              "ToolTip": "D:\\ThucTap\\Microsoft Visual Studio\\source\\QuanLyCongViec\\QuanLyCongViec.API\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "QuanLyCongViec.API\\Controllers\\TasksController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAzwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T16:22:46.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ITaskService.cs",
+              "DocumentMoniker": "D:\\ThucTap\\Microsoft Visual Studio\\source\\QuanLyCongViec\\QuanLyCongViec.Application\\Interfaces\\ITaskService.cs",
+              "RelativeDocumentMoniker": "QuanLyCongViec.Application\\Interfaces\\ITaskService.cs",
+              "ToolTip": "D:\\ThucTap\\Microsoft Visual Studio\\source\\QuanLyCongViec\\QuanLyCongViec.Application\\Interfaces\\ITaskService.cs",
+              "RelativeToolTip": "QuanLyCongViec.Application\\Interfaces\\ITaskService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T16:20:59.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "D:\\ThucTap\\Microsoft Visual Studio\\source\\QuanLyCongViec\\QuanLyCongViec.Infrastructure\\Repositories\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "QuanLyCongViec.Infrastructure\\Repositories\\GenericRepository.cs",
+              "ToolTip": "D:\\ThucTap\\Microsoft Visual Studio\\source\\QuanLyCongViec\\QuanLyCongViec.Infrastructure\\Repositories\\GenericRepository.cs",
+              "RelativeToolTip": "QuanLyCongViec.Infrastructure\\Repositories\\GenericRepository.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwDUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T15:40:16.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "D:\\ThucTap\\Microsoft Visual Studio\\source\\QuanLyCongViec\\QuanLyCongViec.Application\\Interfaces\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "QuanLyCongViec.Application\\Interfaces\\IGenericRepository.cs",
+              "ToolTip": "D:\\ThucTap\\Microsoft Visual Studio\\source\\QuanLyCongViec\\QuanLyCongViec.Application\\Interfaces\\IGenericRepository.cs",
+              "RelativeToolTip": "QuanLyCongViec.Application\\Interfaces\\IGenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T15:36:46.216Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

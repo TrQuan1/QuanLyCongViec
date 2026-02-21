@@ -1,0 +1,15 @@
+D:\ThucTap\Microsoft Visual Studio\source\QuanLyCongViec\QuanLyCongViec.Application\bin\Debug\net8.0\QuanLyCongViec.Application.deps.json
+D:\ThucTap\Microsoft Visual Studio\source\QuanLyCongViec\QuanLyCongViec.Application\bin\Debug\net8.0\QuanLyCongViec.Application.dll
+D:\ThucTap\Microsoft Visual Studio\source\QuanLyCongViec\QuanLyCongViec.Application\bin\Debug\net8.0\QuanLyCongViec.Application.pdb
+D:\ThucTap\Microsoft Visual Studio\source\QuanLyCongViec\QuanLyCongViec.Application\bin\Debug\net8.0\QuanLyCongViec.Domain.dll
+D:\ThucTap\Microsoft Visual Studio\source\QuanLyCongViec\QuanLyCongViec.Application\bin\Debug\net8.0\QuanLyCongViec.Domain.pdb
+D:\ThucTap\Microsoft Visual Studio\source\QuanLyCongViec\QuanLyCongViec.Application\obj\Debug\net8.0\QuanLyCongViec.Application.csproj.AssemblyReference.cache
+D:\ThucTap\Microsoft Visual Studio\source\QuanLyCongViec\QuanLyCongViec.Application\obj\Debug\net8.0\QuanLyCongViec.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\ThucTap\Microsoft Visual Studio\source\QuanLyCongViec\QuanLyCongViec.Application\obj\Debug\net8.0\QuanLyCongViec.Application.AssemblyInfoInputs.cache
+D:\ThucTap\Microsoft Visual Studio\source\QuanLyCongViec\QuanLyCongViec.Application\obj\Debug\net8.0\QuanLyCongViec.Application.AssemblyInfo.cs
+D:\ThucTap\Microsoft Visual Studio\source\QuanLyCongViec\QuanLyCongViec.Application\obj\Debug\net8.0\QuanLyCongViec.Application.csproj.CoreCompileInputs.cache
+D:\ThucTap\Microsoft Visual Studio\source\QuanLyCongViec\QuanLyCongViec.Application\obj\Debug\net8.0\QuanLyCo.C4006177.Up2Date
+D:\ThucTap\Microsoft Visual Studio\source\QuanLyCongViec\QuanLyCongViec.Application\obj\Debug\net8.0\QuanLyCongViec.Application.dll
+D:\ThucTap\Microsoft Visual Studio\source\QuanLyCongViec\QuanLyCongViec.Application\obj\Debug\net8.0\refint\QuanLyCongViec.Application.dll
+D:\ThucTap\Microsoft Visual Studio\source\QuanLyCongViec\QuanLyCongViec.Application\obj\Debug\net8.0\QuanLyCongViec.Application.pdb
+D:\ThucTap\Microsoft Visual Studio\source\QuanLyCongViec\QuanLyCongViec.Application\obj\Debug\net8.0\ref\QuanLyCongViec.Application.dll

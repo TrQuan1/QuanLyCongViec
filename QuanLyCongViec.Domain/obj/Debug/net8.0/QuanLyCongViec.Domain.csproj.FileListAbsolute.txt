@@ -1,0 +1,11 @@
+D:\ThucTap\Microsoft Visual Studio\source\QuanLyCongViec\QuanLyCongViec.Domain\bin\Debug\net8.0\QuanLyCongViec.Domain.deps.json
+D:\ThucTap\Microsoft Visual Studio\source\QuanLyCongViec\QuanLyCongViec.Domain\bin\Debug\net8.0\QuanLyCongViec.Domain.dll
+D:\ThucTap\Microsoft Visual Studio\source\QuanLyCongViec\QuanLyCongViec.Domain\bin\Debug\net8.0\QuanLyCongViec.Domain.pdb
+D:\ThucTap\Microsoft Visual Studio\source\QuanLyCongViec\QuanLyCongViec.Domain\obj\Debug\net8.0\QuanLyCongViec.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\ThucTap\Microsoft Visual Studio\source\QuanLyCongViec\QuanLyCongViec.Domain\obj\Debug\net8.0\QuanLyCongViec.Domain.AssemblyInfoInputs.cache
+D:\ThucTap\Microsoft Visual Studio\source\QuanLyCongViec\QuanLyCongViec.Domain\obj\Debug\net8.0\QuanLyCongViec.Domain.AssemblyInfo.cs
+D:\ThucTap\Microsoft Visual Studio\source\QuanLyCongViec\QuanLyCongViec.Domain\obj\Debug\net8.0\QuanLyCongViec.Domain.csproj.CoreCompileInputs.cache
+D:\ThucTap\Microsoft Visual Studio\source\QuanLyCongViec\QuanLyCongViec.Domain\obj\Debug\net8.0\QuanLyCongViec.Domain.dll
+D:\ThucTap\Microsoft Visual Studio\source\QuanLyCongViec\QuanLyCongViec.Domain\obj\Debug\net8.0\refint\QuanLyCongViec.Domain.dll
+D:\ThucTap\Microsoft Visual Studio\source\QuanLyCongViec\QuanLyCongViec.Domain\obj\Debug\net8.0\QuanLyCongViec.Domain.pdb
+D:\ThucTap\Microsoft Visual Studio\source\QuanLyCongViec\QuanLyCongViec.Domain\obj\Debug\net8.0\ref\QuanLyCongViec.Domain.dll

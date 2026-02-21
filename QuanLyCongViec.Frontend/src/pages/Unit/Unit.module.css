@@ -1,0 +1,155 @@
+/* src/pages/Unit/Unit.module.css */
+
+.container {
+    padding: 20px;
+    flex: 1;
+    background-color: #ffffff;
+    border-radius: 10px;
+    min-height: 80vh;
+}
+
+/* --- HEADER & TÌM KIẾM --- */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+    flex-wrap: wrap; /* Giúp không bị vỡ giao diện trên màn nhỏ */
+    gap: 15px;
+}
+
+.title {
+    color: #2c3e50;
+    margin: 0;
+    margin-right: auto; /* Đẩy phần search sang phải */
+    font-size: 24px;
+}
+
+.controls {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.searchInput {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 1px solid #bdc3c7;
+    min-width: 250px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+.searchInput:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+}
+
+.btnCreate {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(39, 174, 96, 0.2);
+    white-space: nowrap; /* Giữ chữ không bị xuống dòng */
+    transition: transform 0.2s;
+}
+.btnCreate:hover { transform: translateY(-2px); }
+
+/* --- LƯỚI DANH SÁCH (GRID) --- */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border: 1px solid #eee;
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer; /* Báo hiệu click được */
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.cardHeader {
+    color: #2980b9;
+    margin-top: 0;
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.managerInfo {
+    font-size: 13px;
+    color: #e67e22;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.description {
+    color: #7f8c8d;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    flex-grow: 1; /* Đẩy nút xuống đáy nếu nội dung ngắn */
+}
+
+/* --- NÚT HÀNH ĐỘNG (SỬA/XÓA) --- */
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: auto;
+    gap: 10px;
+    border-top: 1px dashed #eee;
+    padding-top: 15px;
+}
+
+.btnEdit, .btnDelete {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 13px;
+    color: white;
+    transition: opacity 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.btnEdit { background-color: #f39c12; }
+.btnDelete { background-color: #e74c3c; }
+
+.btnEdit:hover, .btnDelete:hover { opacity: 0.9; }
+
+/* --- TRẠNG THÁI KHÔNG CÓ DỮ LIỆU --- */
+.noResults {
+    grid-column: 1 / -1; /* Chiếm toàn bộ chiều ngang */
+    text-align: center;
+    color: #95a5a6;
+    padding: 60px 20px;
+    background: #f9f9f9;
+    border-radius: 12px;
+    border: 1px dashed #ddd;
+}
+
+.noResultsText {
+    font-size: 18px;
+    font-weight: 500;
+    margin: 0;
+}

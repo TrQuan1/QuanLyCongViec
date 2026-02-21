@@ -1,0 +1,102 @@
+/* src/components/common/Sidebar.module.css */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    box-sizing: border-box;
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+
+.userProfile {
+    display: flex;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #34495e;
+    margin-bottom: 20px;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #3498db;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 18px;
+    flex-shrink: 0; /* Giúp avatar không bị méo */
+}
+
+.userInfo {
+    margin-left: 10px;
+    overflow: hidden; /* Ẩn chữ nếu dài quá */
+}
+
+.menu {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.item {
+    padding: 12px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #bdc3c7;
+    font-weight: 500;
+}
+
+.item:hover {
+    background-color: #34495e;
+    color: #fff;
+}
+
+/* Class cho mục đang được chọn */
+.activeItem {
+    background-color: #3498db;
+    color: #fff;
+    font-weight: bold;
+}
+
+.logoutBtn {
+    padding: 10px;
+    background-color: #e74c3c;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+    margin-top: 10px;
+}
+
+.logoutBtn:hover {
+    background-color: #c0392b;
+}
+
+/* Thêm vào cuối file Sidebar.module.css */
+.badge {
+    background-color: #e74c3c; /* Màu đỏ */
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 10px;
+    position: absolute;
+    right: 15px; /* Căn phải */
+    top: 50%;
+    transform: translateY(-50%);
+    box-shadow: 0 0 5px rgba(0,0,0,0.3);
+}
